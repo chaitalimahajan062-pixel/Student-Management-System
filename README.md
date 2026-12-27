@@ -27,10 +27,6 @@ The project `database.sql` creates these same structures without copying real st
 6. Open `http://localhost/Student-Management-System/login.php`.
 7. Sign in using an admin email/password present in the imported admin table.
 
-## Faculty demo login from the supplied admin SQL
-- Email: `admin1@gmail.com`
-- Password: `12345`
-
 The supplied SQL stores demo passwords as plain text. On a successful login, this app upgrades that admin password to a secure PHP password hash.
 
 ## GitHub
